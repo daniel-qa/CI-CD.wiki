@@ -1,6 +1,6 @@
 ### **CI CD 簡介**
 
-**CI/CD**代表持续集成/持续交付（Continuous Integration/Continuous Delivery），是一种软件开发流程和实践方法。
+**CI/CD**代表持续集成/持续交付（**Continuous Integration/Continuous Delivery**），是一种软件开发流程和实践方法。
 
 通过自动化和频繁的集成、测试和交付过程，实现更快速、可靠和可持续的软件交付。
 
