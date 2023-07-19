@@ -2,4 +2,4 @@
 
 > * [CI (Continuous Integration)說明](https://github.com/daniel-qa/CI-CD/wiki/CI-(-Continuous-Integration))
 
-> * [CI (Continuous Delivery)說明](https://github.com/daniel-qa/CI-CD/wiki/CD-(-Continuous-Delivery)
+> * [CD (Continuous Delivery)說明](https://github.com/daniel-qa/CI-CD/wiki/CD-(-Continuous-Delivery))
