@@ -1,4 +1,4 @@
-## 持续集成（Continuous Integration，简称CI）
+## CI（Continuous Integration，）持續集成
 
 **持续集成（Continuous Integration，简称CI）**是一种**软件开发实践**，
 
